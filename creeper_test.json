@@ -1,0 +1,38 @@
+{
+  "name": "Creeper",
+  "version": "1.0",
+  "parts": [
+    {
+      "name": "body",
+      "position": [0, 12, 0],
+      "type": "pivot",
+      "parts": [
+        {
+          "name": "head",
+          "position": [0, 18, 0],
+          "type": "pivot"
+        },
+        {
+          "name": "front_right_leg",
+          "position": [-3, 6, -3],
+          "type": "pivot"
+        },
+        {
+          "name": "front_left_leg",
+          "position": [3, 6, -3],
+          "type": "pivot"
+        },
+        {
+          "name": "back_right_leg",
+          "position": [-3, 6, 3],
+          "type": "pivot"
+        },
+        {
+          "name": "back_left_leg",
+          "position": [3, 6, 3],
+          "type": "pivot"
+        }
+      ]
+    }
+  ]
+}

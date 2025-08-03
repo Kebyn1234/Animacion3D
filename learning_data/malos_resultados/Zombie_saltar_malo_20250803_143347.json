@@ -1,0 +1,26 @@
+{
+  "personaje": "Zombie",
+  "accion": "saltar",
+  "evaluacion": "malo",
+  "razon": "muy rígido",
+  "parametros_web": {
+    "leg_amplitude": 30.0,
+    "arm_amplitude": 15.0,
+    "body_bounce": 2.0,
+    "cycle_duration": 2.0
+  },
+  "animacion_data": {
+    "keyframes": {
+      "0": {
+        "test": "data"
+      },
+      "1": {
+        "test": "data2"
+      }
+    },
+    "estructura_nombre": "Zombie"
+  },
+  "timestamp": "2025-08-03T14:33:47.017053",
+  "total_frames": 2,
+  "estructura_usada": "Zombie"
+}

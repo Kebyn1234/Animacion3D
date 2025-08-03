@@ -1,0 +1,176 @@
+{
+    "name": "Steve",
+    "texture": "entity/steve",
+    "texture_size": [
+        64,
+        64
+    ],
+    "parts": [
+        {
+            "name": "body",
+            "position": [
+                0,
+                0,
+                12
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "upper",
+                "axis": [
+                    "x",
+                    "y",
+                    "z"
+                ],
+                "direction": [
+                    "both",
+                    "both",
+                    "both"
+                ],
+                "offset": 6,
+                "size": 10
+            },
+            "parts": [
+                {
+                    "name": "head",
+                    "position": [
+                        0,
+                        0,
+                        12
+                    ],
+                    "type": "pivot",
+                    "parts": [
+                        {
+                            "name": "head_top",
+                            "position": [
+                                0,
+                                0,
+                                8
+                            ],
+                            "type": "end_point"
+                        }
+                    ]
+                },
+                {
+                    "name": "right_arm",
+                    "position": [
+                        -6,
+                        0,
+                        10
+                    ],
+                    "type": "pivot",
+                    "bend": {
+                        "part": "lower",
+                        "axis": [
+                            "x"
+                        ],
+                        "direction": [
+                            "forward"
+                        ],
+                        "offset": -8
+                    },
+                    "parts": [
+                        {
+                            "name": "right_hand",
+                            "position": [
+                                0,
+                                0,
+                                -16
+                            ],
+                            "type": "end_point"
+                        }
+                    ]
+                },
+                {
+                    "name": "left_arm",
+                    "position": [
+                        6,
+                        0,
+                        10
+                    ],
+                    "type": "pivot",
+                    "bend": {
+                        "part": "lower",
+                        "axis": [
+                            "x"
+                        ],
+                        "direction": [
+                            "forward"
+                        ],
+                        "offset": -8
+                    },
+                    "parts": [
+                        {
+                            "name": "left_hand",
+                            "position": [
+                                0,
+                                0,
+                                -16
+                            ],
+                            "type": "end_point"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "right_leg",
+            "position": [
+                -2,
+                0,
+                12
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "lower",
+                "axis": [
+                    "x"
+                ],
+                "direction": [
+                    "backward"
+                ],
+                "offset": -8
+            },
+            "parts": [
+                {
+                    "name": "right_foot",
+                    "position": [
+                        0,
+                        0,
+                        -16
+                    ],
+                    "type": "end_point"
+                }
+            ]
+        },
+        {
+            "name": "left_leg",
+            "position": [
+                2,
+                0,
+                12
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "lower",
+                "axis": [
+                    "x"
+                ],
+                "direction": [
+                    "backward"
+                ],
+                "offset": -8
+            },
+            "parts": [
+                {
+                    "name": "left_foot",
+                    "position": [
+                        0,
+                        0,
+                        -16
+                    ],
+                    "type": "end_point"
+                }
+            ]
+        }
+    ]
+}

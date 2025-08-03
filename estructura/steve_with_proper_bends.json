@@ -1,0 +1,121 @@
+{
+    "name": "Steve",
+    "texture": "entity/steve",
+    "texture_size": [
+        64,
+        64
+    ],
+    "parts": [
+        {
+            "name": "body",
+            "position": [
+                0,
+                12,
+                0
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "upper",
+                "axis": [
+                    "x",
+                    "y",
+                    "z"
+                ],
+                "direction": [
+                    "both",
+                    "both",
+                    "both"
+                ],
+                "offset": 6,
+                "size": 10
+            },
+            "parts": [
+                {
+                    "name": "head",
+                    "position": [
+                        0,
+                        12,
+                        0
+                    ],
+                    "type": "pivot"
+                },
+                {
+                    "name": "right_arm",
+                    "position": [
+                        -6,
+                        10,
+                        0
+                    ],
+                    "type": "pivot",
+                    "bend": {
+                        "part": "lower",
+                        "axis": [
+                            "x"
+                        ],
+                        "direction": [
+                            "forward"
+                        ],
+                        "offset": -6
+                    }
+                },
+                {
+                    "name": "left_arm",
+                    "position": [
+                        6,
+                        10,
+                        0
+                    ],
+                    "type": "pivot",
+                    "bend": {
+                        "part": "lower",
+                        "axis": [
+                            "x"
+                        ],
+                        "direction": [
+                            "forward"
+                        ],
+                        "offset": -6
+                    }
+                }
+            ]
+        },
+        {
+            "name": "right_leg",
+            "position": [
+                -2,
+                12,
+                0
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "lower",
+                "axis": [
+                    "x"
+                ],
+                "direction": [
+                    "backward"
+                ],
+                "offset": -6
+            }
+        },
+        {
+            "name": "left_leg",
+            "position": [
+                2,
+                12,
+                0
+            ],
+            "type": "pivot",
+            "bend": {
+                "part": "lower",
+                "axis": [
+                    "x"
+                ],
+                "direction": [
+                    "backward"
+                ],
+                "offset": -6
+            }
+        }
+    ]
+}

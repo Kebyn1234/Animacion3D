@@ -1,0 +1,45 @@
+2025-08-01 18:42:43,777 - __main__ - INFO - === INICIANDO SISTEMA DE ANIMACI�N IA MINECRAFT ===
+2025-08-01 18:42:43,777 - __main__ - INFO - Configurando entorno...
+2025-08-01 18:42:43,778 - __main__ - INFO - Directorio creado/verificado: estructura
+2025-08-01 18:42:43,779 - __main__ - INFO - Directorio creado/verificado: frames_output
+2025-08-01 18:42:43,779 - __main__ - INFO - Directorio creado/verificado: bad_results
+2025-08-01 18:42:43,779 - __main__ - INFO - Directorio creado/verificado: logs
+2025-08-01 18:42:43,780 - __main__ - ERROR - Error creando estructuras: No module named 'scripts'
+2025-08-01 18:42:43,781 - __main__ - INFO - Visualizador iniciado en hilo separado
+2025-08-01 18:42:43,781 - __main__ - INFO - Sistema iniciado correctamente
+2025-08-01 18:42:43,781 - __main__ - INFO - Usa la interfaz gr�fica para:
+2025-08-01 18:42:43,782 - __main__ - ERROR - Error en visualizador: No module named 'scripts'
+2025-08-01 18:42:43,782 - __main__ - INFO - 1. Cargar/crear estructuras de Minecraft
+2025-08-01 18:42:43,782 - __main__ - INFO - 2. Enviar comandos a la IA
+2025-08-01 18:42:43,782 - __main__ - INFO - 3. Proporcionar feedback
+2025-08-01 18:42:43,782 - __main__ - INFO - 4. Visualizar animaciones
+2025-08-01 18:43:53,940 - __main__ - INFO - === INICIANDO SISTEMA DE ANIMACI�N IA MINECRAFT ===
+2025-08-01 18:43:53,940 - __main__ - INFO - Configurando entorno...
+2025-08-01 18:43:53,941 - __main__ - INFO - Directorio creado/verificado: estructura
+2025-08-01 18:43:53,941 - __main__ - INFO - Directorio creado/verificado: frames_output
+2025-08-01 18:43:53,942 - __main__ - INFO - Directorio creado/verificado: bad_results
+2025-08-01 18:43:53,942 - __main__ - INFO - Directorio creado/verificado: logs
+2025-08-01 18:43:53,943 - __main__ - ERROR - Error creando estructuras: No module named 'scripts'
+2025-08-01 18:43:53,943 - __main__ - INFO - Visualizador iniciado en hilo separado
+2025-08-01 18:43:53,944 - __main__ - INFO - Sistema iniciado correctamente
+2025-08-01 18:43:53,944 - __main__ - INFO - Usa la interfaz gr�fica para:
+2025-08-01 18:43:53,944 - __main__ - ERROR - Error en visualizador: No module named 'scripts'
+2025-08-01 18:43:53,944 - __main__ - INFO - 1. Cargar/crear estructuras de Minecraft
+2025-08-01 18:43:53,944 - __main__ - INFO - 2. Enviar comandos a la IA
+2025-08-01 18:43:53,944 - __main__ - INFO - 3. Proporcionar feedback
+2025-08-01 18:43:53,945 - __main__ - INFO - 4. Visualizar animaciones
+2025-08-01 18:55:08,893 - __main__ - INFO - === INICIANDO SISTEMA DE ANIMACI�N IA MINECRAFT ===
+2025-08-01 18:55:08,893 - __main__ - INFO - Configurando entorno...
+2025-08-01 18:55:08,894 - __main__ - INFO - Directorio creado/verificado: estructura
+2025-08-01 18:55:08,894 - __main__ - INFO - Directorio creado/verificado: frames_output
+2025-08-01 18:55:08,894 - __main__ - INFO - Directorio creado/verificado: bad_results
+2025-08-01 18:55:08,895 - __main__ - INFO - Directorio creado/verificado: logs
+2025-08-01 18:55:08,895 - __main__ - ERROR - Error creando estructuras: No module named 'scripts'
+2025-08-01 18:55:08,896 - __main__ - INFO - Visualizador iniciado en hilo separado
+2025-08-01 18:55:08,897 - __main__ - INFO - Sistema iniciado correctamente
+2025-08-01 18:55:08,897 - __main__ - INFO - Usa la interfaz gr�fica para:
+2025-08-01 18:55:08,897 - __main__ - ERROR - Error en visualizador: No module named 'scripts'
+2025-08-01 18:55:08,897 - __main__ - INFO - 1. Cargar/crear estructuras de Minecraft
+2025-08-01 18:55:08,897 - __main__ - INFO - 2. Enviar comandos a la IA
+2025-08-01 18:55:08,898 - __main__ - INFO - 3. Proporcionar feedback
+2025-08-01 18:55:08,898 - __main__ - INFO - 4. Visualizar animaciones

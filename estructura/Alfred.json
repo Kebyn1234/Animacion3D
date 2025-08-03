@@ -1,0 +1,58 @@
+{
+    "manual_connections": [
+        [
+            "bend_right_arm",
+            "right_hand"
+        ],
+        [
+            "right_arm",
+            "bend_right_arm"
+        ],
+        [
+            "right_arm",
+            "left_arm"
+        ],
+        [
+            "left_arm",
+            "bend_left_arm"
+        ],
+        [
+            "bend_left_arm",
+            "left_hand"
+        ],
+        [
+            "head",
+            "bend_body"
+        ],
+        [
+            "bend_body",
+            "body"
+        ],
+        [
+            "body",
+            "right_leg"
+        ],
+        [
+            "body",
+            "left_leg"
+        ],
+        [
+            "right_leg",
+            "bend_right_leg"
+        ],
+        [
+            "left_leg",
+            "bend_left_leg"
+        ],
+        [
+            "bend_right_leg",
+            "right_foot"
+        ],
+        [
+            "bend_left_leg",
+            "left_foot"
+        ]
+    ],
+    "total_connections": 13,
+    "timestamp": "2025-08-02 11:14:39"
+}

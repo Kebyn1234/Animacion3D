@@ -1,0 +1,66 @@
+{
+  "name": "Steve",
+  "version": "1.0",
+  "parts": [
+    {
+      "name": "body",
+      "position": [0, 12, 0],
+      "type": "pivot",
+      "parts": [
+        {
+          "name": "head",
+          "position": [0, 24, 0],
+          "type": "pivot"
+        },
+        {
+          "name": "right_arm",
+          "position": [-6, 22, 0],
+          "type": "pivot",
+          "parts": [
+            {
+              "name": "bend_right_arm",
+              "position": [-6, 16, 0],
+              "type": "bend"
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "position": [6, 22, 0],
+          "type": "pivot",
+          "parts": [
+            {
+              "name": "bend_left_arm",
+              "position": [6, 16, 0],
+              "type": "bend"
+            }
+          ]
+        },
+        {
+          "name": "right_leg",
+          "position": [-2, 12, 0],
+          "type": "pivot",
+          "parts": [
+            {
+              "name": "bend_right_leg",
+              "position": [-2, 6, 0],
+              "type": "bend"
+            }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "position": [2, 12, 0],
+          "type": "pivot",
+          "parts": [
+            {
+              "name": "bend_left_leg",
+              "position": [2, 6, 0],
+              "type": "bend"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
